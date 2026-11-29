@@ -10640,3 +10640,8 @@ timestamp_utc,symbol,action,status,amount,confidence,reasoning,short_sma,long_sm
 2026-11-29T19:00:41+00:00,SOL/USD,BUY,skipped,,,confidence 45 below minimum 65,,,,,,,,
 2026-11-29T19:00:41+00:00,LINK/USD,BUY,skipped,,,confidence 30 below minimum 65,,,,,,,,
 2026-11-29T19:00:41+00:00,DOGE/USD,BUY,skipped,,,confidence 50 below minimum 65,,,,,,,,
+2026-11-29T20:00:44+00:00,BTC/USD,HOLD,skipped,,,"6h avg is 1.22% above 24h avg (bullish crossover), but price is below the long-term trend filter - sitting out a confirmed downtrend",,,,,,,,
+2026-11-29T20:00:44+00:00,ETH/USD,HOLD,skipped,,,"6h avg is 1.00% above 24h avg (bullish crossover), but price is below the long-term trend filter - sitting out a confirmed downtrend",,,,,,,,
+2026-11-29T20:00:44+00:00,SOL/USD,BUY,skipped,,,confidence 46 below minimum 65,,,,,,,,
+2026-11-29T20:00:44+00:00,LINK/USD,BUY,skipped,,,confidence 27 below minimum 65,,,,,,,,
+2026-11-29T20:00:44+00:00,DOGE/USD,BUY,skipped,,,confidence 52 below minimum 65,,,,,,,,
