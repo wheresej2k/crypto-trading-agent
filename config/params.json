@@ -3,7 +3,7 @@
   "short_sma_window": 6,
   "long_sma_window": 24,
   "trend_window": 360,
-  "stop_loss_pct": 18,
+  "stop_loss_pct": 15,
   "take_profit_pct": 10,
   "min_confidence": 65,
   "max_position_pct": 15,
