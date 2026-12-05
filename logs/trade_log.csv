@@ -11335,3 +11335,8 @@ timestamp_utc,symbol,action,status,amount,confidence,reasoning,short_sma,long_sm
 2026-12-05T05:00:55+00:00,SOL/USD,HOLD,skipped,,,6h avg -9.80% vs 24h avg - no actionable signal,,,,,,,,
 2026-12-05T05:00:55+00:00,LINK/USD,HOLD,skipped,,,6h avg -8.52% vs 24h avg - no actionable signal,,,,,,,,
 2026-12-05T05:00:55+00:00,DOGE/USD,HOLD,skipped,,,6h avg -12.70% vs 24h avg - no actionable signal,,,,,,,,
+2026-12-05T06:01:03+00:00,BTC/USD,HOLD,skipped,,,6h avg -9.14% vs 24h avg - no actionable signal,,,,,,,,
+2026-12-05T06:01:03+00:00,ETH/USD,HOLD,skipped,,,6h avg -7.42% vs 24h avg - no actionable signal,,,,,,,,
+2026-12-05T06:01:03+00:00,SOL/USD,HOLD,skipped,,,6h avg -9.37% vs 24h avg - no actionable signal,,,,,,,,
+2026-12-05T06:01:03+00:00,LINK/USD,HOLD,skipped,,,6h avg -8.28% vs 24h avg - no actionable signal,,,,,,,,
+2026-12-05T06:01:03+00:00,DOGE/USD,HOLD,skipped,,,6h avg -12.34% vs 24h avg - no actionable signal,,,,,,,,
