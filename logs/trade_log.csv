@@ -11950,3 +11950,8 @@ timestamp_utc,symbol,action,status,amount,confidence,reasoning,short_sma,long_sm
 2026-12-09T20:00:49+00:00,SOL/USD,HOLD,skipped,,,"6h avg is 2.67% above 24h avg (bullish crossover), but price is below the long-term trend filter - sitting out a confirmed downtrend",,,,,,,,
 2026-12-09T20:00:49+00:00,LINK/USD,HOLD,skipped,,,"6h avg is 2.42% above 24h avg (bullish crossover), but price is below the long-term trend filter - sitting out a confirmed downtrend",,,,,,,,
 2026-12-09T20:00:49+00:00,DOGE/USD,HOLD,skipped,,,"6h avg is 1.52% above 24h avg (bullish crossover), but price is below the long-term trend filter - sitting out a confirmed downtrend",,,,,,,,
+2026-12-09T21:01:00+00:00,BTC/USD,HOLD,skipped,,,"6h avg is 3.67% above 24h avg (bullish crossover), but price is below the long-term trend filter - sitting out a confirmed downtrend",,,,,,,,
+2026-12-09T21:01:00+00:00,ETH/USD,HOLD,skipped,,,"6h avg is 3.51% above 24h avg (bullish crossover), but price is below the long-term trend filter - sitting out a confirmed downtrend",,,,,,,,
+2026-12-09T21:01:00+00:00,SOL/USD,HOLD,skipped,,,"6h avg is 2.27% above 24h avg (bullish crossover), but price is below the long-term trend filter - sitting out a confirmed downtrend",,,,,,,,
+2026-12-09T21:01:00+00:00,LINK/USD,HOLD,skipped,,,"6h avg is 1.90% above 24h avg (bullish crossover), but price is below the long-term trend filter - sitting out a confirmed downtrend",,,,,,,,
+2026-12-09T21:01:00+00:00,DOGE/USD,HOLD,skipped,,,"6h avg is 0.94% above 24h avg (bullish crossover), but price is below the long-term trend filter - sitting out a confirmed downtrend",,,,,,,,
