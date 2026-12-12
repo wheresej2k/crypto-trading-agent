@@ -12320,3 +12320,4 @@ timestamp_utc,symbol,action,status,amount,confidence,reasoning,short_sma,long_sm
 2026-12-12T19:00:38+00:00,SOL/USD,HOLD,skipped,,,"6h avg is 0.47% above 24h avg (bullish crossover), but price is below the long-term trend filter - sitting out a confirmed downtrend",,,,,,,,
 2026-12-12T19:00:38+00:00,LINK/USD,HOLD,skipped,,,6h avg -0.34% vs 24h avg - no actionable signal,,,,,,,,
 2026-12-12T19:00:38+00:00,DOGE/USD,HOLD,skipped,,,"6h avg is 0.47% above 24h avg (bullish crossover), but price is below the long-term trend filter - sitting out a confirmed downtrend",,,,,,,,
+2026-12-12T20:07:27+00:00,SYSTEM,ERROR,failed,,,"HTTPSConnectionPool(host='paper-api.alpaca.markets', port=443): Max retries exceeded with url: /v2/account (Caused by ConnectTimeoutError(<HTTPSConnection(host='paper-api.alpaca.markets', port=443) at 0x7fe8164418d0>, 'Connection to paper-api.alpaca.markets timed out. (connect timeout=None)'))",,,,,,,,
