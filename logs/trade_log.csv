@@ -12937,3 +12937,8 @@ timestamp_utc,symbol,action,status,amount,confidence,reasoning,short_sma,long_sm
 2026-12-17T15:01:04+00:00,DOGE/USD,HOLD,skipped,,,"6h avg is 3.02% above 24h avg (bullish crossover), but price is below the long-term trend filter - sitting out a confirmed downtrend",,,,,,,,
 2026-12-17T15:01:04+00:00,LINK/USD,BUY,skipped,,,position already open and protected - not adding to it,,,,,,,,
 2026-12-17T15:01:05+00:00,ETH/USD,BUY,executed,15377.02,95.99026883937313,"6h avg ($1437.2370) is 3.84% above 24h avg ($1384.0932) - bullish crossover, price above the long-term trend filter",1437.237,1384.093208,271915d1-ae89-4377-9c04-89e81adc4176,32e2366b,,,,
+2026-12-17T16:00:53+00:00,BTC/USD,HOLD,skipped,,,"6h avg is 2.21% above 24h avg (bullish crossover), but price is below the long-term trend filter - sitting out a confirmed downtrend",,,,,,,,
+2026-12-17T16:00:53+00:00,SOL/USD,HOLD,skipped,,,"6h avg is 3.08% above 24h avg (bullish crossover), but price is below the long-term trend filter - sitting out a confirmed downtrend",,,,,,,,
+2026-12-17T16:00:53+00:00,DOGE/USD,HOLD,skipped,,,"6h avg is 3.02% above 24h avg (bullish crossover), but price is below the long-term trend filter - sitting out a confirmed downtrend",,,,,,,,
+2026-12-17T16:00:53+00:00,ETH/USD,BUY,skipped,,,position already open and protected - not adding to it,,,,,,,,
+2026-12-17T16:00:53+00:00,LINK/USD,BUY,skipped,,,position already open and protected - not adding to it,,,,,,,,
