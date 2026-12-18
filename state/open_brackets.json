@@ -9,5 +9,16 @@
     "target_order_id": "893d000b-a688-4b75-ac2f-fa355c015d09",
     "opened_at": "2026-12-18T20:01:01.669572+00:00",
     "high_water": 1523.96
+  },
+  "DOGE/USD": {
+    "trade_id": "5464d232",
+    "symbol": "DOGE/USD",
+    "qty": 312472.824169199,
+    "entry_price": 0.047921891,
+    "stop_price": 0.039295950620000006,
+    "target_price": 0.052714080100000005,
+    "target_order_id": "5e6de576-7f7c-4101-a092-a2667e7908d5",
+    "opened_at": "2026-12-18T23:00:59.943136+00:00",
+    "high_water": 0.047921891
   }
 }
