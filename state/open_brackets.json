@@ -1,1 +1,13 @@
-{}
+{
+  "ETH/USD": {
+    "trade_id": "bd6a940c",
+    "symbol": "ETH/USD",
+    "qty": 9.955432873,
+    "entry_price": 1499.18983768,
+    "stop_price": 1229.3356668976,
+    "target_price": 1649.108821448,
+    "target_order_id": "893d000b-a688-4b75-ac2f-fa355c015d09",
+    "opened_at": "2026-12-18T20:01:01.669572+00:00",
+    "high_water": 1499.18983768
+  }
+}
