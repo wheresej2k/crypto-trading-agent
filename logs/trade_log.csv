@@ -13268,3 +13268,8 @@ timestamp_utc,symbol,action,status,amount,confidence,reasoning,short_sma,long_sm
 2026-12-19T21:00:54+00:00,DOGE/USD,BUY,skipped,,,confidence 13 below minimum 65,,,,,,,,
 2026-12-19T21:00:54+00:00,ETH/USD,SELL,executed,9.955432873,4.833702140314357,"6h avg ($1550.5415) is 0.19% below 24h avg ($1553.5453) - bearish crossover, exiting position",,,384627fa-3ace-44d6-b660-4f67cc6a18ff,,,,,
 2026-12-19T21:00:54+00:00,ETH/USD,CLOSE,executed,,,,,,,bd6a940c,signal_exit,1499.189838,1547.57106,3.23
+2026-12-19T22:00:43+00:00,BTC/USD,BUY,skipped,,,confidence 4 below minimum 65,,,,,,,,
+2026-12-19T22:00:43+00:00,ETH/USD,HOLD,skipped,,,6h avg -0.30% vs 24h avg - no actionable signal,,,,,,,,
+2026-12-19T22:00:43+00:00,SOL/USD,BUY,skipped,,,confidence 6 below minimum 65,,,,,,,,
+2026-12-19T22:00:43+00:00,LINK/USD,HOLD,skipped,,,6h avg -0.65% vs 24h avg - no actionable signal,,,,,,,,
+2026-12-19T22:00:43+00:00,DOGE/USD,BUY,skipped,,,confidence 7 below minimum 65,,,,,,,,
