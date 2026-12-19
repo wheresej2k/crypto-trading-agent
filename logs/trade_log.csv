@@ -13251,3 +13251,9 @@ timestamp_utc,symbol,action,status,amount,confidence,reasoning,short_sma,long_sm
 2026-12-19T19:00:47+00:00,SOL/USD,BUY,skipped,,,confidence 25 below minimum 65,,,,,,,,
 2026-12-19T19:00:47+00:00,LINK/USD,BUY,skipped,,,confidence 5 below minimum 65,,,,,,,,
 2026-12-19T19:00:47+00:00,DOGE/USD,BUY,skipped,,,confidence 27 below minimum 65,,,,,,,,
+2026-12-19T20:00:52+00:00,BTC/USD,BUY,skipped,,,confidence 13 below minimum 65,,,,,,,,
+2026-12-19T20:00:52+00:00,ETH/USD,BUY,skipped,,,confidence 1 below minimum 65,,,,,,,,
+2026-12-19T20:00:52+00:00,SOL/USD,BUY,skipped,,,confidence 18 below minimum 65,,,,,,,,
+2026-12-19T20:00:52+00:00,DOGE/USD,BUY,skipped,,,confidence 20 below minimum 65,,,,,,,,
+2026-12-19T20:00:53+00:00,LINK/USD,SELL,executed,1883.653621245,5.147024163902263,"6h avg ($7.9215) is 0.21% below 24h avg ($7.9378) - bearish crossover, exiting position",,,b6bbf154-57de-40d9-9772-d8535f10b9a5,,,,,
+2026-12-19T20:00:53+00:00,LINK/USD,CLOSE,executed,,,,,,,2f169645,signal_exit,8.043031,7.792483,-3.12

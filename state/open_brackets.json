@@ -32,17 +32,6 @@
     "opened_at": "2026-12-19T01:00:49.945542+00:00",
     "high_water": 60.526
   },
-  "LINK/USD": {
-    "trade_id": "2f169645",
-    "symbol": "LINK/USD",
-    "qty": 1883.653621245,
-    "entry_price": 8.043031448,
-    "stop_price": 6.595285787360001,
-    "target_price": 8.847334592800001,
-    "target_order_id": "dbf6d538-9edf-458b-b542-ec109fd13412",
-    "opened_at": "2026-12-19T03:00:42.325268+00:00",
-    "high_water": 8.043031448
-  },
   "BTC/USD": {
     "trade_id": "ff1b7d9c",
     "symbol": "BTC/USD",
