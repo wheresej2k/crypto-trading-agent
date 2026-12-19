@@ -8,7 +8,7 @@
     "target_price": 1649.108821448,
     "target_order_id": "893d000b-a688-4b75-ac2f-fa355c015d09",
     "opened_at": "2026-12-18T20:01:01.669572+00:00",
-    "high_water": 1523.96
+    "high_water": 1538.58
   },
   "DOGE/USD": {
     "trade_id": "5464d232",
@@ -19,6 +19,17 @@
     "target_price": 0.052714080100000005,
     "target_order_id": "5e6de576-7f7c-4101-a092-a2667e7908d5",
     "opened_at": "2026-12-18T23:00:59.943136+00:00",
-    "high_water": 0.047921891
+    "high_water": 0.048747
+  },
+  "SOL/USD": {
+    "trade_id": "c415ec73",
+    "symbol": "SOL/USD",
+    "qty": 253.973640513,
+    "entry_price": 59.211723446,
+    "stop_price": 48.55361322572001,
+    "target_price": 65.1328957906,
+    "target_order_id": "4b11820c-0adc-479e-8125-f54681b80e6f",
+    "opened_at": "2026-12-19T01:00:49.945542+00:00",
+    "high_water": 59.211723446
   }
 }
