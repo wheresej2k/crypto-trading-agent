@@ -8,7 +8,7 @@
     "target_price": 1649.108821448,
     "target_order_id": "893d000b-a688-4b75-ac2f-fa355c015d09",
     "opened_at": "2026-12-18T20:01:01.669572+00:00",
-    "high_water": 1567.06
+    "high_water": 1575.1
   },
   "DOGE/USD": {
     "trade_id": "5464d232",
@@ -52,6 +52,6 @@
     "target_price": 51762.487942033,
     "target_order_id": "8bc5740e-1580-45b2-a60e-8a7494d25e58",
     "opened_at": "2026-12-19T06:00:58.302049+00:00",
-    "high_water": 47056.80722003
+    "high_water": 47221.793
   }
 }
