@@ -20,16 +20,5 @@
     "target_order_id": "4b11820c-0adc-479e-8125-f54681b80e6f",
     "opened_at": "2026-12-19T01:00:49.945542+00:00",
     "high_water": 60.526
-  },
-  "BTC/USD": {
-    "trade_id": "ff1b7d9c",
-    "symbol": "BTC/USD",
-    "qty": 0.320783388,
-    "entry_price": 47056.80722003,
-    "stop_price": 38586.58192042461,
-    "target_price": 51762.487942033,
-    "target_order_id": "8bc5740e-1580-45b2-a60e-8a7494d25e58",
-    "opened_at": "2026-12-19T06:00:58.302049+00:00",
-    "high_water": 47280.0
   }
 }
