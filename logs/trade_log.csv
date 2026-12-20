@@ -13311,3 +13311,8 @@ timestamp_utc,symbol,action,status,amount,confidence,reasoning,short_sma,long_sm
 2026-12-20T04:00:46+00:00,SOL/USD,CLOSE,executed,,,,,,,c415ec73,signal_exit,59.211723,59.286744,0.13
 2026-12-20T04:00:46+00:00,DOGE/USD,SELL,executed,312472.824169199,4.24363625793519,"6h avg ($0.0498) is 0.17% below 24h avg ($0.0499) - bearish crossover, exiting position",,,a823f364-0ced-4132-bbf5-4e2e29221725,,,,,
 2026-12-20T04:00:46+00:00,DOGE/USD,CLOSE,executed,,,,,,,5464d232,signal_exit,0.047922,0.049163,2.59
+2026-12-20T04:37:53+00:00,BTC/USD,HOLD,skipped,,,6h avg -0.32% vs 24h avg - no actionable signal,,,,,,,,
+2026-12-20T04:37:53+00:00,ETH/USD,HOLD,skipped,,,6h avg -0.09% vs 24h avg - no actionable signal,,,,,,,,
+2026-12-20T04:37:53+00:00,SOL/USD,HOLD,skipped,,,6h avg -0.21% vs 24h avg - no actionable signal,,,,,,,,
+2026-12-20T04:37:53+00:00,LINK/USD,HOLD,skipped,,,6h avg -0.75% vs 24h avg - no actionable signal,,,,,,,,
+2026-12-20T04:37:53+00:00,DOGE/USD,HOLD,skipped,,,6h avg -0.17% vs 24h avg - no actionable signal,,,,,,,,
