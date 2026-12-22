@@ -13701,3 +13701,8 @@ timestamp_utc,symbol,action,status,amount,confidence,reasoning,short_sma,long_sm
 2026-12-22T23:01:03+00:00,SOL/USD,BUY,skipped,,,confidence 55 below minimum 65,,,,,,,,
 2026-12-22T23:01:03+00:00,LINK/USD,BUY,skipped,,,confidence 30 below minimum 65,,,,,,,,
 2026-12-22T23:01:03+00:00,DOGE/USD,BUY,executed,15255.89,76.32690884307682,"6h avg ($0.0494) is 3.05% above 24h avg ($0.0480) - bullish crossover, price above the long-term trend filter",0.049441,0.047977,a543af53-d7eb-44c5-9001-bcaf5168c329,4592b4a0,,,,
+2026-12-22T23:46:44+00:00,BTC/USD,BUY,skipped,,,confidence 54 below minimum 65,,,,,,,,
+2026-12-22T23:46:44+00:00,ETH/USD,BUY,skipped,,,confidence 43 below minimum 65,,,,,,,,
+2026-12-22T23:46:44+00:00,SOL/USD,BUY,skipped,,,confidence 55 below minimum 65,,,,,,,,
+2026-12-22T23:46:44+00:00,LINK/USD,BUY,skipped,,,confidence 30 below minimum 65,,,,,,,,
+2026-12-22T23:46:44+00:00,DOGE/USD,BUY,skipped,,,position already open and protected - not adding to it,,,,,,,,
