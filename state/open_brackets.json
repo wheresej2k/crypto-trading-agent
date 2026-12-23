@@ -9,5 +9,27 @@
     "target_order_id": "a543af53-d7eb-44c5-9001-bcaf5168c329",
     "opened_at": "2026-12-22T23:01:03.533906+00:00",
     "high_water": 0.051652893
+  },
+  "BTC/USD": {
+    "trade_id": "44f3252b",
+    "symbol": "BTC/USD",
+    "qty": 0.309840268,
+    "entry_price": 48054.305733299,
+    "stop_price": 39404.53070130518,
+    "target_price": 52859.7363066289,
+    "target_order_id": "90a6034e-a632-4fd2-b61d-09710204f60a",
+    "opened_at": "2026-12-23T00:00:45.611473+00:00",
+    "high_water": 48054.305733299
+  },
+  "SOL/USD": {
+    "trade_id": "faf425dd",
+    "symbol": "SOL/USD",
+    "qty": 246.54689191,
+    "entry_price": 60.526040239,
+    "stop_price": 49.63135299598,
+    "target_price": 66.5786442629,
+    "target_order_id": "74f7b5c8-8eca-49c8-9030-9c850ff375a9",
+    "opened_at": "2026-12-23T00:00:45.751576+00:00",
+    "high_water": 60.526040239
   }
 }
