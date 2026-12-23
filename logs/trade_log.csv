@@ -13805,3 +13805,8 @@ timestamp_utc,symbol,action,status,amount,confidence,reasoning,short_sma,long_sm
 2026-12-23T16:01:13+00:00,DOGE/USD,HOLD,skipped,,,6h avg -0.70% vs 24h avg - no actionable signal,,,,,,,,
 2026-12-23T16:01:14+00:00,BTC/USD,SELL,executed,0.309840268,0.6373496509773824,"6h avg ($46916.8325) is 0.03% below 24h avg ($46928.7965) - bearish crossover, exiting position",,,85eead98-de2d-472c-8287-f729aadd3619,,,,,
 2026-12-23T16:01:14+00:00,BTC/USD,CLOSE,executed,,,,,,,44f3252b,signal_exit,48054.305733,46603.399765,-3.02
+2026-12-23T17:01:11+00:00,BTC/USD,HOLD,skipped,,,6h avg -0.31% vs 24h avg - no actionable signal,,,,,,,,
+2026-12-23T17:01:11+00:00,ETH/USD,HOLD,skipped,,,6h avg -0.59% vs 24h avg - no actionable signal,,,,,,,,
+2026-12-23T17:01:11+00:00,SOL/USD,HOLD,skipped,,,6h avg -0.44% vs 24h avg - no actionable signal,,,,,,,,
+2026-12-23T17:01:11+00:00,LINK/USD,HOLD,skipped,,,6h avg -0.78% vs 24h avg - no actionable signal,,,,,,,,
+2026-12-23T17:01:11+00:00,DOGE/USD,HOLD,skipped,,,6h avg -1.07% vs 24h avg - no actionable signal,,,,,,,,
