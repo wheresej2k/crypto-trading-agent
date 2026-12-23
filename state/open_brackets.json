@@ -1,15 +1,4 @@
 {
-  "DOGE/USD": {
-    "trade_id": "4592b4a0",
-    "symbol": "DOGE/USD",
-    "qty": 289671.002352027,
-    "entry_price": 0.051652893,
-    "stop_price": 0.04235537226,
-    "target_price": 0.056818182300000006,
-    "target_order_id": "a543af53-d7eb-44c5-9001-bcaf5168c329",
-    "opened_at": "2026-12-22T23:01:03.533906+00:00",
-    "high_water": 0.051652893
-  },
   "BTC/USD": {
     "trade_id": "44f3252b",
     "symbol": "BTC/USD",
@@ -20,27 +9,5 @@
     "target_order_id": "90a6034e-a632-4fd2-b61d-09710204f60a",
     "opened_at": "2026-12-23T00:00:45.611473+00:00",
     "high_water": 48054.305733299
-  },
-  "SOL/USD": {
-    "trade_id": "faf425dd",
-    "symbol": "SOL/USD",
-    "qty": 246.54689191,
-    "entry_price": 60.526040239,
-    "stop_price": 49.63135299598,
-    "target_price": 66.5786442629,
-    "target_order_id": "74f7b5c8-8eca-49c8-9030-9c850ff375a9",
-    "opened_at": "2026-12-23T00:00:45.751576+00:00",
-    "high_water": 60.526040239
-  },
-  "ETH/USD": {
-    "trade_id": "28fe5aeb",
-    "symbol": "ETH/USD",
-    "qty": 9.704676049,
-    "entry_price": 1527.17266867,
-    "stop_price": 1252.2815883094,
-    "target_price": 1679.889935537,
-    "target_order_id": "c3bf4c95-5e17-4add-a23d-1a67f68f46dc",
-    "opened_at": "2026-12-23T01:00:48.791168+00:00",
-    "high_water": 1527.17266867
   }
 }
