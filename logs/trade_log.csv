@@ -13975,3 +13975,8 @@ timestamp_utc,symbol,action,status,amount,confidence,reasoning,short_sma,long_sm
 2026-12-24T21:13:00+00:00,SOL/USD,BUY,skipped,,,confidence 31 below minimum 65,,,,,,,,
 2026-12-24T21:13:00+00:00,LINK/USD,BUY,skipped,,,confidence 26 below minimum 65,,,,,,,,
 2026-12-24T21:13:00+00:00,DOGE/USD,BUY,skipped,,,confidence 4 below minimum 65,,,,,,,,
+2026-12-24T22:00:56+00:00,BTC/USD,BUY,skipped,,,confidence 43 below minimum 65,,,,,,,,
+2026-12-24T22:00:56+00:00,ETH/USD,BUY,skipped,,,confidence 7 below minimum 65,,,,,,,,
+2026-12-24T22:00:56+00:00,SOL/USD,BUY,skipped,,,confidence 22 below minimum 65,,,,,,,,
+2026-12-24T22:00:56+00:00,LINK/USD,BUY,skipped,,,confidence 14 below minimum 65,,,,,,,,
+2026-12-24T22:00:56+00:00,DOGE/USD,HOLD,skipped,,,6h avg -0.25% vs 24h avg - no actionable signal,,,,,,,,
