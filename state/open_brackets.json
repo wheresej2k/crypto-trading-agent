@@ -1,13 +1,1 @@
-{
-  "BTC/USD": {
-    "trade_id": "cb542638",
-    "symbol": "BTC/USD",
-    "qty": 0.294531961,
-    "entry_price": 49523.17698535,
-    "stop_price": 40609.005127987,
-    "target_price": 54475.49468388501,
-    "target_order_id": "ea5756be-fab4-4e66-bbc1-0ceaef68503b",
-    "opened_at": "2026-12-24T18:01:04.802785+00:00",
-    "high_water": 50400.0
-  }
-}
+{}
