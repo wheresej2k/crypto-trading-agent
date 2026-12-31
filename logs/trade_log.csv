@@ -14846,3 +14846,8 @@ timestamp_utc,symbol,action,status,amount,confidence,reasoning,short_sma,long_sm
 2026-12-31T05:00:57+00:00,BTC/USD,BUY,skipped,,,position already open and protected - not adding to it,,,,,,,,
 2026-12-31T05:00:57+00:00,LINK/USD,BUY,skipped,,,position already open and protected - not adding to it,,,,,,,,
 2026-12-31T05:00:57+00:00,ETH/USD,BUY,executed,14870.01,74.48747528171522,"6h avg ($1634.4235) is 2.98% above 24h avg ($1587.1348) - bullish crossover, price above the long-term trend filter",1634.4235,1587.134833,e2d8e517-6c80-466f-ba73-1d9a093bf57f,d73f6e4e,,,,
+2026-12-31T06:00:38+00:00,SOL/USD,BUY,skipped,,,confidence 46 below minimum 65,,,,,,,,
+2026-12-31T06:00:38+00:00,DOGE/USD,BUY,skipped,,,confidence 61 below minimum 65,,,,,,,,
+2026-12-31T06:00:38+00:00,BTC/USD,BUY,skipped,,,position already open and protected - not adding to it,,,,,,,,
+2026-12-31T06:00:38+00:00,ETH/USD,BUY,skipped,,,position already open and protected - not adding to it,,,,,,,,
+2026-12-31T06:00:38+00:00,LINK/USD,BUY,skipped,,,position already open and protected - not adding to it,,,,,,,,
