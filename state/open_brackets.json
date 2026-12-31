@@ -10,17 +10,6 @@
     "opened_at": "2026-12-31T04:00:49.389170+00:00",
     "high_water": 51269.319
   },
-  "LINK/USD": {
-    "trade_id": "6bc34306",
-    "symbol": "LINK/USD",
-    "qty": 1854.74521061,
-    "entry_price": 7.902118483,
-    "stop_price": 6.479737156060001,
-    "target_price": 8.6923303313,
-    "target_order_id": "4808482f-f22e-44b8-9f77-07988d10b437",
-    "opened_at": "2026-12-31T04:00:49.670789+00:00",
-    "high_water": 7.902118483
-  },
   "ETH/USD": {
     "trade_id": "d73f6e4e",
     "symbol": "ETH/USD",
