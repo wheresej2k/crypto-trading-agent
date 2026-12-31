@@ -14917,3 +14917,10 @@ timestamp_utc,symbol,action,status,amount,confidence,reasoning,short_sma,long_sm
 2026-12-31T17:01:00+00:00,DOGE/USD,HOLD,skipped,,,"6h avg is 0.13% above 24h avg (bullish crossover), but price is below the long-term trend filter - sitting out a confirmed downtrend",,,,,,,,
 2026-12-31T17:01:00+00:00,LINK/USD,SELL,executed,1854.74521061,4.664698797765547,"6h avg ($7.6275) is 0.19% below 24h avg ($7.6417) - bearish crossover, exiting position",,,1f3213b4-cce3-425e-b0b1-b1eb8280edc5,,,,,
 2026-12-31T17:01:00+00:00,LINK/USD,CLOSE,executed,,,,,,,6bc34306,signal_exit,7.902118,7.330426,-7.23
+2026-12-31T18:00:59+00:00,SOL/USD,BUY,skipped,,,confidence 12 below minimum 65,,,,,,,,
+2026-12-31T18:00:59+00:00,LINK/USD,HOLD,skipped,,,6h avg -0.96% vs 24h avg - no actionable signal,,,,,,,,
+2026-12-31T18:00:59+00:00,DOGE/USD,HOLD,skipped,,,6h avg -0.53% vs 24h avg - no actionable signal,,,,,,,,
+2026-12-31T18:00:59+00:00,BTC/USD,SELL,executed,0.284892524,9.420366262358261,"6h avg ($50048.5972) is 0.38% below 24h avg ($50237.9009) - bearish crossover, exiting position",,,ca1e521c-993c-4fdc-8307-285a04017bde,,,,,
+2026-12-31T18:00:59+00:00,BTC/USD,CLOSE,executed,,,,,,,fcfbd5de,signal_exit,51132.781255,49084.162231,-4.01
+2026-12-31T18:01:00+00:00,ETH/USD,SELL,executed,8.834828607,3.068242160867922,"6h avg ($1614.1021) is 0.12% below 24h avg ($1616.0855) - bearish crossover, exiting position",,,764d1d87-7503-449b-b7e8-e0329932e506,,,,,
+2026-12-31T18:01:00+00:00,ETH/USD,CLOSE,executed,,,,,,,d73f6e4e,signal_exit,1646.948642,1580.859543,-4.01
