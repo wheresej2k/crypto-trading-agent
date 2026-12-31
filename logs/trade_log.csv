@@ -14851,3 +14851,8 @@ timestamp_utc,symbol,action,status,amount,confidence,reasoning,short_sma,long_sm
 2026-12-31T06:00:38+00:00,BTC/USD,BUY,skipped,,,position already open and protected - not adding to it,,,,,,,,
 2026-12-31T06:00:38+00:00,ETH/USD,BUY,skipped,,,position already open and protected - not adding to it,,,,,,,,
 2026-12-31T06:00:38+00:00,LINK/USD,BUY,skipped,,,position already open and protected - not adding to it,,,,,,,,
+2026-12-31T07:00:57+00:00,SOL/USD,BUY,skipped,,,confidence 41 below minimum 65,,,,,,,,
+2026-12-31T07:00:57+00:00,DOGE/USD,BUY,skipped,,,confidence 60 below minimum 65,,,,,,,,
+2026-12-31T07:00:57+00:00,BTC/USD,BUY,skipped,,,position already open and protected - not adding to it,,,,,,,,
+2026-12-31T07:00:57+00:00,ETH/USD,BUY,skipped,,,position already open and protected - not adding to it,,,,,,,,
+2026-12-31T07:00:57+00:00,LINK/USD,BUY,skipped,,,position already open and protected - not adding to it,,,,,,,,
