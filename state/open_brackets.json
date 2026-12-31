@@ -8,7 +8,7 @@
     "target_price": 56246.05938094,
     "target_order_id": "523abc34-cb70-4741-aa55-404bbd045696",
     "opened_at": "2026-12-31T04:00:49.389170+00:00",
-    "high_water": 51132.7812554
+    "high_water": 51269.319
   },
   "LINK/USD": {
     "trade_id": "6bc34306",
@@ -20,5 +20,16 @@
     "target_order_id": "4808482f-f22e-44b8-9f77-07988d10b437",
     "opened_at": "2026-12-31T04:00:49.670789+00:00",
     "high_water": 7.902118483
+  },
+  "ETH/USD": {
+    "trade_id": "d73f6e4e",
+    "symbol": "ETH/USD",
+    "qty": 8.834828607,
+    "entry_price": 1646.948642381,
+    "stop_price": 1350.49788675242,
+    "target_price": 1811.6435066191,
+    "target_order_id": "e2d8e517-6c80-466f-ba73-1d9a093bf57f",
+    "opened_at": "2026-12-31T05:00:57.180718+00:00",
+    "high_water": 1646.948642381
   }
 }
